@@ -9,3 +9,8 @@ A Python-based data science portfolio project built to model the linear mathemat
 
 ##  Project Architecture
 The notebook defines an independent speed spectrum vector ($x$-axis) and multiplies it against distinct gear coefficients ($y$-axis variables) to dynamically track engine stress curves before intersecting with a designated 6,000 RPM redline threshold.
+
+## 🤖 Tools & Acknowledgements
+* **Core Execution:** Logic written and structured by me in Python.
+* **AI Collaboration:** Used AI as a pair programmer for notebook JSON scaffolding.
+* **Documentation:** Utilized AI assistance to write clear line-by-line learning comments.
